@@ -1,7 +1,7 @@
 # 詐欺サイトチェッカー 同梱ブラックリスト
 # 出典: HaGeZi DNS Blocklists - Fake (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt)
 # ライセンス: GPL-3.0 (https://github.com/hagezi/dns-blocklists/blob/main/LICENSE)
-# 更新日: 2026-12-06  件数: 10496
+# 更新日: 2026-12-07  件数: 10501
 01crypto.com
 0dgwn.bemobtrcks.com
 0el-preiswert-kaufen.de
@@ -188,6 +188,7 @@ agrial-culture.com
 agrialfinanzen.de
 agriandindusupply.com
 agricolaindustrial.com
+agrigrovemart.com
 agriservice640.com
 agritechcenter.de
 agroelementgmbh.de
@@ -246,6 +247,7 @@ alessandrozavettiweste.de
 alex-deals.com
 alexisggpools.com
 alfa-aesar.fr
+alfcasino1.com
 alfiag.cfd
 alfinags.work
 alfonsa.de
@@ -386,6 +388,7 @@ amoora.de
 amouravienna.com
 amp-finance.com
 amprisiaenergies.com
+amsglobalhub.com
 amsterdam-nl.com
 amsterdamout.store
 amundi-france.com
@@ -462,6 +465,7 @@ antmineroutlet.com
 antobi-shop.de
 antrag-pflegegrad.de
 antriebdiscount.de
+antriebprode.com
 anuchka.store
 anuraclo.com
 anwalt-sirrenberg.com
@@ -552,6 +556,7 @@ arin-solar.ch
 arkalogistic.top
 arkamgym.com
 arketrabatt.de
+arlequinfinance.com
 arlequininvest.io
 armodafinil.cz
 armodamunchen.de
@@ -1295,7 +1300,6 @@ blundstonedeutschland.de
 bluttestzuhause.com
 bmgebaeudereinigung.de
 bmn-online.de
-bms-promaschinen.com
 bmwadvent.com
 bmwmt2026online.com
 bnp-otc.com
@@ -1771,7 +1775,6 @@ cintra.group
 cinzpflanzenhof.com
 circlefraktionspanel.de
 circularsales.de
-cirkuldeutschland.de
 cirtadistribution.com
 citmarkets.com
 citrades.com
@@ -2002,6 +2005,7 @@ csbclo.de
 csbsts.site
 cschwindt24.de
 csschwindt.de
+ct-broker.com
 ctbike.pl
 cterfilk.monster
 ctoption.com
@@ -2127,6 +2131,7 @@ dbooking.de
 dbpass.de
 dbw-handel.de
 dc-germania.com
+dc-versand.de
 dcjdkqrf.shop
 de-angebot.site
 de-bike.com
@@ -2472,6 +2477,7 @@ dream-fun.com
 dreamsleepz.de
 dreamwardrobe.online
 drechselbanke.com
+drechselwebshop.com
 drehmoment-shop.com
 dreihundertpunkt.de
 drelkuvizen-at.net
@@ -2983,6 +2989,7 @@ excite-anhaenger.de
 excitingmarkets.com
 exclusive-keys.de
 exclusiveskis.com
+exfinances.com
 exklusiv-online.de
 exklusivendesign.com
 exklusivrad.de
@@ -3072,6 +3079,7 @@ fahrspab.com
 fahrtechnikteile.com
 fahrzeugcamp.com
 fahrzeugkomfort.de
+fahrzeugteile-shop.com
 fainki.com
 fair-praesente.de
 fairvesta.de
@@ -3322,7 +3330,6 @@ forgeboxcontainers.com
 formalot.com
 formeri.shop
 fornialegnaaccessori.com
-foronhausgeraete.de
 forsaleinthebahamas.com
 forstbetriebstarkholz.de
 forstbrennholz.de
@@ -4114,6 +4121,7 @@ hauptmarkt.com
 haus-apotheke.eu
 haus-elektro.de
 haus-kaufen-istrien.de
+hausaura.de
 hausdampf.com
 hausgeek.com
 hausgerat.com
@@ -4170,6 +4178,7 @@ heatingcontainers.com
 heatingonsale.com
 heatsy-hamburg.de
 hebero.de
+hechtkloth-brennholz.com
 heckmeist.shop
 hederich-co.de
 heidel-heizoel.de
@@ -4219,7 +4228,6 @@ heizgut24.com
 heizhandel.de
 heizholz-express.com
 heizholzbrikett.de
-heizholzkonig.de
 heizio.de
 heiziva.de
 heizix.de
@@ -4379,7 +4387,6 @@ hiziel.de
 hjmyfzzw.com
 hjullagerdrivaxlar.com
 hjz-handel.de
-hk2.hjkgghjj.com
 hkp-biofuels.com
 hlene.com
 hlihdawi.shop
@@ -4487,6 +4494,7 @@ homenestlyauralab.com
 homeoffice--jobs.de
 homeofficekarriere.de
 homeofficeradar.de
+homersport.de
 homestorex.com
 homesupplybest.com
 homesupplymarket.com
@@ -4545,6 +4553,7 @@ hub-wiser.com
 hubbodenpoolservice.de
 hubertkotschnig.at
 hubneme.eu
+hubwerkshop24.com
 huffingtonposttoday.com
 huismeubilair.com
 hunde-katzen.at
@@ -4880,6 +4889,7 @@ jinbeideutschland.shop
 jivligcm.shop
 jjmorganonline.com
 jk-treuhand.de
+jlxdiffusion.com
 jmautopecas.com
 jmbe-finances.com
 jmierrmensshirts.com
@@ -5271,6 +5281,7 @@ klm-personal.net
 klonl.shop
 km-baumarkt.de
 kmgr-shop.com
+kmgr.store
 kmotorrad.de
 kna-99.buzz
 knast-papier.com
@@ -5832,6 +5843,7 @@ luxurypillows.pk
 luxushangematten.com
 luxusleuchten.com
 luxydiamonds.com
+luzuna.com
 lvm-capital.com
 lxxwpcvd.shop
 lydevmkt.shop
@@ -5870,7 +5882,6 @@ magicwandshop.de
 magiluxe-store.com
 magischepfoten.de
 magischesparfum.de
-magiskzip.com
 magtechnik.de
 mahershop24.com
 mahertech24.com
@@ -5942,6 +5953,7 @@ mariemero-salestore.shop
 marien-apotheke-elstra.de
 marievonmallwitzverlag.de
 marinepartde.com
+marinepartdepots.com
 marinerproworks.com
 marinesafetygear.com
 marioholzofenpizza.de
@@ -6021,6 +6033,7 @@ maxmotocenter.com
 maxpotenz.de
 mbh-container.de
 mbike-jena.de
+mc-brennholz.com
 mcafinances.com
 mcbrennholzgifhorn.com
 mccoyn.com
@@ -6255,7 +6268,6 @@ missmodaberlin.de
 misterhaushalt.de
 mitarbeiiterangebote.de
 mitchellandness-de.com
-mitsubishiautopartsshop.com
 mivrex.com
 mixenruhren.de
 mixerie.de
@@ -6458,6 +6470,7 @@ mounjaflow.de
 mountainbike-hotel-harz.de
 mountainbikerabatt.com
 mountainebikeprices.com
+moveislar.com
 movementkoeln.de
 mowaconcept.com
 moxonline.de
@@ -6613,7 +6626,6 @@ naturwaerme-karow.de
 natuuroutlet.com
 nauticalpartsstore.com
 nauticaukwebsite.com
-nauticwerk.com
 navantepharmaceuticals.com
 navaru.de
 navessaa.com
@@ -7180,6 +7192,7 @@ pandabrokersvip.com
 pandora-at.at
 pandora-deutschland.de
 pandora-outlet.de
+pandorade.de
 pandoras-outlet.com
 panelaeki.de
 pankratiusgarten.de
@@ -7503,7 +7516,6 @@ pridesaunaclub.com
 prima-sport.de
 primada.de
 primalekarna.com
-primavo24.de
 prime-analytics.de
 prime-deutschland.com
 prime-smog.com
@@ -7521,6 +7533,7 @@ prinsale.com
 printtestpageonline.com
 privaninvestment.com
 private-wine.com
+pro-binary.com
 pro-containers.de
 pro-hubei-online.com
 pro-radler.de
@@ -7686,7 +7699,6 @@ radrudel.de
 radselect.de
 radsport-viernheim.de
 radteiledeal.com
-radtrikotoutlet.de
 radtrikottourdefrance.de
 radverkauf.com
 radzeit.com
@@ -8066,7 +8078,6 @@ saleelectrical.com
 saleemrizwan.com
 salegermaniatools.com
 salehasafdarglobalconsulting.com
-salehokasports.com
 salejcb.de
 salelcov.click
 salemeds24.com
@@ -8229,6 +8240,7 @@ scotlandnewstoday.com
 scoutandspark.shop
 scpieurope.com
 screenacy.co
+screenfreedays.com
 screenwithenvy.de
 sdjiy.shop
 se-sthqntm-64.com
@@ -8258,6 +8270,7 @@ selbsthilfegruppekonstant.de
 select-football.com
 selectedmedsonline.com
 sellano.de
+sellhqvs.best
 selorentiva.com
 selvorinai.net
 selwynmelis.com
@@ -8416,7 +8429,6 @@ shutterlans.myshopify.com
 shuttleockstore.com
 shuuykj.com
 sicama.eu
-sideinstaller.com
 sidiaustria.com
 sieker-versand.de
 sieundihn.de
@@ -8772,7 +8784,6 @@ standesamtportal.com
 standesamturkunde.de
 standpellet.de
 standprofi.com
-stanley1913.com
 stanleycup.com.de
 stanleycupthailand.com
 stanleydeutschlandshop.de
@@ -9039,7 +9050,6 @@ talvurieks.online
 talvurieks.org
 tamarisdanmark.com
 tangobonn.de
-tanner-shoes.com
 tapetenweltde.com
 tapex-tapes.de
 tara-energy.de
@@ -9186,7 +9196,6 @@ thegentlemenstore.de
 thegoels.net
 thehealthyrituals.shop
 theheraldnewstoday.com
-thehickorygolfer.com
 theindependentnewstoday.com
 theirishtimestoday.com
 thejbweld.com
@@ -9655,7 +9664,6 @@ unternehmenstegister.de
 unterwaeschede.de
 unzerfinanzpro.de
 up2sales.de
-upap-papu.post
 upysztxb.shop
 uqhpcgsq.shop
 urban-rituals.shop
@@ -9683,7 +9691,6 @@ ussolesensation.com
 ustennisaccessories.com
 uswestnews.com
 utilitech-anhaenger.com
-uttpforum.st
 utubechannelsforsale.com
 uvives.de
 uwb-beratung.com
@@ -9955,7 +9962,6 @@ wacooball.com
 waerme-pumpen24.de
 waermepumpe-solar.de
 waermewelt.com
-waffenlager.com
 wagner-baumaschinen.com
 wahlgartenalltag.com
 wakato-online.net
@@ -10356,7 +10362,6 @@ yes-pills.com
 yeti-southafrica.co.za
 yeti.com.de
 yguxodod.shop
-yinga-vital.de
 yinzmkt-sales.com
 yiqixiuba.com
 yiyang-solar.com
