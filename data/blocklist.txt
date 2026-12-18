@@ -1,7 +1,7 @@
 # 詐欺サイトチェッカー 同梱ブラックリスト
 # 出典: HaGeZi DNS Blocklists - Fake (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt)
 # ライセンス: GPL-3.0 (https://github.com/hagezi/dns-blocklists/blob/main/LICENSE)
-# 更新日: 2026-12-17  件数: 9638
+# 更新日: 2026-12-18  件数: 9626
 01crypto.com
 0dgwn.bemobtrcks.com
 0el-preiswert-kaufen.de
@@ -670,7 +670,6 @@ autoteilefachmarkt.de
 autoteileonlineshop.com
 autoteilepilotpluss.de
 autoteilepreisvergleich.org
-autoteilewerkzeug.com
 autotoolmaster24.com
 autry-deutschland.de
 autryjapan.net
@@ -883,7 +882,6 @@ bekos.at
 belagus.com
 beleuchtung-online.com
 beleuchtungprada.com
-beleuchtungrabatt.com
 belezapreventiva.com
 beliebteapotheken.com
 belizal.com
@@ -1004,6 +1002,7 @@ betrailo.com
 betrendy.site
 betrugs-check.de
 betrugsrecht.de
+bettbezugrabatt.com
 bettwarenundtextilien.com
 bewerberzentrale.com
 bewerte-den-shop.de
@@ -1098,7 +1097,6 @@ billigerstore.de
 billigesanitaerwerkzeuge.com
 billigesfahrrad.com
 billigeuhren.com
-billiggarten.com
 billighandyhullen.de
 billigmoebel.de
 billigmountainbike.com
@@ -1226,7 +1224,6 @@ bonsaiexperte.com
 bonvya.com
 bookspot.shop
 boomaya.com
-boostedbuys.com
 borde-brennholzpaulusgmbh.com
 borofund.com
 borvane.com
@@ -1337,7 +1334,6 @@ brg-investissement.com
 bricksb.com
 bricoandpool.com
 brightfinance.co
-brightsidesavings.com
 brightwayv.com
 brillianci.co
 brinkmann-mode.de
@@ -1458,7 +1454,6 @@ campinglagea.com
 campinglagern.com
 campingpas.de
 campingspezialisten.com
-camptool-shop.com
 canada-pharmacy-24h.com
 canadadrugsdirect.com
 canadadrugstore.com
@@ -1524,7 +1519,6 @@ carvana-mgr.com
 carvana-team.com
 casaamarela.store
 casagetyard.com
-casagomart.com
 casaivora.com
 casamarkt.de
 casamo.shop
@@ -1539,7 +1533,6 @@ castanerschuhesale.de
 castolonios.de
 casualstreet.de
 casualtry.de
-casupermk.best
 cat2fip.co
 caterpillar-finland.com
 caterpillar-nederland.com
@@ -2335,8 +2328,6 @@ dw-energieholz.de
 dwellcollect.com
 dwellglory.com
 dwellhavenly.com
-dwellingix.com
-dwellinguse.com
 dwellivory.com
 dwellserene.com
 dwgbeautyshop.com
@@ -2462,7 +2453,6 @@ eibxyijt.shop
 eichhholtzsale.com
 ein-kaffee.de
 einfach-oel.com
-einfacherkredit.com
 einfachknorke.de
 einfachlagerverwaltung.de
 einfachmobel.com
@@ -2605,7 +2595,6 @@ epicoolerklima.shop
 epoxyworkshop.de
 equi-shop.cz
 equipamentoscasarejos.com.br
-equipdiscount24.com
 equity-cap.com
 equitycapitals.com
 erad-sport.de
@@ -2822,7 +2811,6 @@ fahrradwerkzeuge-de.com
 fahrradzentrum.com
 fahrradzubehor-prada.com
 fahrradzubehorschritte.com
-fahrspab.com
 fahrzeugcamp.com
 fahrzeugkomfort.de
 fahrzeugteile-shop.com
@@ -2833,6 +2821,7 @@ fakebinance.com
 fakegoldengoose.net
 faketasche.de
 falinas.at
+falinas.de
 falkeco.de
 falken-stein.de
 falkenstahl.de
@@ -2840,6 +2829,7 @@ falthammer-markt.com
 famigo24.de
 familieenhaustiere.de
 familienbegleiterin.de
+familienzeltneu.com
 family-drugs.net
 familyhistoryjamaica.com
 familyshoptop.com
@@ -2925,6 +2915,7 @@ fewo-fiedler.de
 ffcchh.com
 ffinasshop.com
 fiammshop.eu
+fideltylife.com
 fidsonline.org
 fiduciacarepartners.com
 fiduciaops.com
@@ -3679,6 +3670,7 @@ gutenshop.com
 guterkauf.com
 guterkauf.com.de
 gutes-angebot.net
+gutes-holz.com
 gutgarten.com
 gutgolf.com
 gutkauf.shop
@@ -3896,7 +3888,6 @@ heizoel-tankstelle.de
 heizoel24-preise.com
 heizoel24.shop
 heizoel24h.de
-heizoelblitz.de
 heizoelbp.de
 heizoeldeal.de
 heizoelhanse.com
@@ -4513,6 +4504,7 @@ jojodiscount56.com
 jojofish.com
 jokery-casino-online.de
 jokerycasino-online.de
+joketland.com
 jokettlannd.com
 joko-musik.com
 jolamsneaker.com
@@ -4562,7 +4554,6 @@ k-apotheke.de
 k4-kulturgarten.de
 ka-pharma.com
 kabahinfo.net
-kabelschuhekaufen.com
 kabilon.com
 kadiwo.de
 kadoshops.de
@@ -4608,6 +4599,7 @@ kama-kral.cz
 kamagra-akce.eu
 kamagra-cz.cz
 kamagra-eshop-cesko.cz
+kamagra-eshop.cz
 kamagra-eshop.eu
 kamagra-eshop.sk
 kamagra-goedkoop.nl
@@ -4635,7 +4627,6 @@ kamagra.love
 kamagra.net
 kamagra.sk
 kamagra.trade
-kamagra1.cz
 kamagra365.cz
 kamagra4australia.com
 kamagrabestellen.eu
@@ -4744,6 +4735,9 @@ kbs-management.cc
 kedros-zeklant.de
 kedssuomi.com
 keen--shoes.com
+keepass.com.au
+keepassdb.com
+keepasssync.com
 keilwerth-shop.com
 keinerlei-holz.de
 keksa.de
@@ -4998,12 +4992,14 @@ lamp-laboratory.com
 lampenbillig.com
 lampendream.com
 lampeplus.de
+lampeverkauf.com
 lan-gensallz.com
 lan-gensalz.com
 lan-gensalz.de
 landkaffee.com
 landmaschinen-deutschland.de
 landtechnikdirekt.com
+landwirtschaftlicheegbr.com
 landwirtschaftshop.com
 lanetjanst.com
 lankeleisi.de
@@ -5268,7 +5264,6 @@ longchampsale.de
 longrunfood.com
 loomzo.com
 loop-earplugsschweiz.com
-loopearplugs.at
 loporty.shop
 loraartweare.shop
 lorenz-kurreisen.de
@@ -5383,6 +5378,7 @@ magicwandshop.de
 magiluxe-store.com
 magischepfoten.de
 magischesparfum.de
+magiskapk.net
 magiskzip.com
 magtechnik.de
 mahershop24.com
@@ -5530,7 +5526,6 @@ mcbrennholzgifhorn.com
 mccoyn.com
 mcdart-store.de
 mcmoutlet.de
-mdcequipamentos.com
 mdmetalsdiamonds.shop
 meamarkt.de
 measuremaster.de
@@ -5850,9 +5845,7 @@ moflin.net
 mohieldeenpharmacy.com
 mojakamagra.sk
 moje-lekarna.com
-mojekamagra.com
 mojekamagra.cz
-mojekamagra.eu
 mojekamagra.pro
 mojekamagra.store
 mojekamagra.top
@@ -5956,6 +5949,7 @@ mstf.de
 msw-handel.de
 mt4invest.com
 mtbandroad.com
+mto-service.com
 muckbootdanmark.com
 muckbootsosterreich.at
 muckbootsoutletstore.de
@@ -6478,6 +6472,7 @@ oranza.de
 orbi-mount.com
 orbisolyx.com
 orbitdealsflowtoday.online
+orca-slicerr.com
 orca.in.net
 orcaslicer.in.net
 orchidblazebeauty.com
@@ -6620,7 +6615,6 @@ parfumly.com
 parfumundkosmetik.com
 paris-majeste.com
 paroma.at
-partfuchs.com
 patrickvetter.de
 patrimoine-partenaires.com
 patrimoinefacile.com
@@ -6744,7 +6738,6 @@ pharmatheke-europe.com
 pharmrx-1.com
 pharmuno.com
 philippsthomas.com
-phippstrailer.com
 phoenix-elektro.com
 phone-pool.de
 photoschneider.de
@@ -7106,7 +7099,6 @@ rattmmotor.shop
 rattzekatz.com
 rauchen-jetzt.de
 raum-lust.de
-raumbauteile.com
 raumduftpflegebedarf.com
 ravenciax.shop
 raytomore.com
@@ -7374,6 +7366,7 @@ rudergerat.myshopify.com
 rudolf-emilia.de
 rudolphmaschine.de
 rufus.tools
+rufuse.com
 ruhrgenuss.de
 rundfunkbeitrag-portal-online.de
 rundfunkbeitragsserviceonline.de
@@ -7498,7 +7491,6 @@ saunawelten.org
 saunazelt-shop.com
 sauvequipeut-online.com
 savetheduckde.com
-savingstsunami.com
 saynebeauty.com
 sbhbrennholzhandelug.de
 sbk-hoffmeyer.de
@@ -7521,7 +7513,6 @@ schiffbootsteile.com
 schildbaum-gartencenter.de
 schirmlieb.store
 schlafglanz.com
-schlaftabletten-rezeptfrei.org
 schleichsite.com
 schleifenpolieren.com
 schloss-pichler.at
@@ -7620,6 +7611,7 @@ senkkopfschraube.com
 sensecap.io
 senvix.de
 sepgoal.com
+sepkicks.com
 serenitybookshop.com
 seriesplus.org
 serndalle.com
@@ -7834,7 +7826,6 @@ smartejobs.de
 smartelampen.com
 smartelektroshop.com
 smartesteckdosen.de
-smarthauswerk.com
 smartheizer.de
 smartinvestorvision.com
 smartinvestsas.com
@@ -7906,7 +7897,6 @@ solarnachweis.de
 solarpanelshartfordct.com
 solarpanelspalmbayfl.com
 solarplatten24.de
-solarpowerde.com
 solarprofi-shop.com
 solarpvwerkzeug.com
 solarsinc.com
@@ -8002,7 +7992,6 @@ spezialwerkzeug-profi.com
 spfpharmacy.com
 spidem-kaffee.de
 spiderbaby.xyz
-spiegellhaus.de
 spielbank-badenwurttemberg.de
 spielburgen.com
 spiele-grotte.de
@@ -8055,6 +8044,7 @@ squarexchange.com
 squeezetoys.de
 srmsaleskpi.com
 srprisk.com
+srylab.bio
 sslzertifikatkaufen.de
 ssrbjc.org
 stabileersatzteile.com
@@ -8231,6 +8221,7 @@ sunkosmetikschule.de
 sunny-kids.de
 sunpaym1.world
 sunpowerprofi.de
+sunrisefundlimited.com
 sunshinedecorllc.com
 sunsoilshop.myshopify.com
 sunsolaraz.shop
@@ -8272,6 +8263,7 @@ swatchs-outlet.de
 swedishwild.shop
 sweet-dealz.com
 swissalpha.io
+swissborg.com-prime.app
 swisscorummanagement.com
 swisslosonline.com
 swissmain.com
@@ -8375,7 +8367,6 @@ techno-maximus.de
 techno-x.de
 technologykr.com
 technopers.com
-techsupportchat.de
 techswap.de
 techtraum.com
 techviy.com
@@ -8449,7 +8440,6 @@ thedailyritualscompany.shop
 thedailytelegraphnewstoday.com
 thedealscloset.com
 thedroppickleballshop.com
-theexplorerco.com
 theexpressnewstoday.com
 thefxleads.com
 thegentlemenstore.de
@@ -8475,7 +8465,6 @@ theprivategroup.net
 thequintnewstoday.com
 theralogixonline.com
 therapieschaukel.com
-theratouch.shop
 thermentausch-gwhs.at
 thermohands.de
 thermomix.world
@@ -8670,7 +8659,6 @@ trade-24.com
 trade-call.com
 trade-pro.io
 trade-republic.acces-online.com
-trade-shop.online
 trade-x.net
 trade.republicgestion.cc
 trade.republicgestion.com
