@@ -1,7 +1,7 @@
 # 詐欺サイトチェッカー 同梱ブラックリスト
 # 出典: HaGeZi DNS Blocklists - Fake (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt)
 # ライセンス: GPL-3.0 (https://github.com/hagezi/dns-blocklists/blob/main/LICENSE)
-# 更新日: 2026-12-18  件数: 9626
+# 更新日: 2026-12-19  件数: 9630
 01crypto.com
 0dgwn.bemobtrcks.com
 0el-preiswert-kaufen.de
@@ -500,7 +500,6 @@ arabues.de
 aradia.com.br
 arbeit-zuhause.com
 arbeitjetzt.com
-arbeitsanzuge24.com
 arbeitskleidung-shop.net
 arbitics.com
 arbitrage-solar.de
@@ -839,7 +838,6 @@ bcm-shop.de
 bcns-shop.com
 bcom-solar.de
 bd222-online.com
-bdgetsju.shop
 bdlcic.com
 bdxkepem.shop
 be-aetlcnshop.com
@@ -933,6 +931,7 @@ best-camping-deals.com
 best-elekt.com
 best-good-winery.com
 best-lightingfixtures.com
+best-onlinedeal.club
 best-pdf.com
 best-pharmacy.to
 best-sauna.org
@@ -1203,6 +1202,7 @@ boatworkssupply.com
 bobostore.de
 bocapital.com
 bodenverlegung-wien.at
+boekerrabatt.com
 boerenwebshop.com
 bog-apotheke.com
 boggbags.de
@@ -1367,7 +1367,6 @@ bs2site.at
 bse-capital.com
 bsgate.eu
 bskmarkt.de
-bsonlineshophk.com
 btcswing.com
 btpcfa-centre.fr
 btrgservices.com
@@ -3159,7 +3158,6 @@ gahas24.de
 gaiabeautyproducts.com
 gain-deals.de
 gainexo.com
-gainful-markets.com
 gaingeneratorpro.de
 galabau-brennholz.com
 galaxygroup.io
@@ -3960,7 +3958,6 @@ heneka-garten.de
 hengjian.eu
 hengtaistore.com
 hensel-markt.com
-hepldhvp82znjgv.shop
 heritagerailbikes.com
 herlange.com
 hermes-project.net
@@ -4383,6 +4380,7 @@ iprimmo.com
 iptv-kaufen-germany.shop
 iptvanbieter.at
 iptvkaufen24.shop
+ipuroangebote.com
 iq-measure.com
 iqcheckup.com
 ique-robot.de
@@ -4470,7 +4468,6 @@ jewelrymejuri.com
 jewelrynovashop.com
 jfajhkpq.shop
 jhagriconseil.com
-jiajo.com
 jimboo.de
 jinbeideutschland.shop
 jivligcm.shop
@@ -4650,6 +4647,7 @@ kamagrapreis.de
 kamagraprodej.com
 kamagrashop.online
 kamagrashop.sk
+kamagrastore.cz
 kamagratablets.com
 kamagratrade.cc
 kamagratrade.com
@@ -4738,6 +4736,7 @@ keen--shoes.com
 keepass.com.au
 keepassdb.com
 keepasssync.com
+keepassxc.cn
 keilwerth-shop.com
 keinerlei-holz.de
 keksa.de
@@ -4755,6 +4754,7 @@ keyom.de
 kfz-ersatzteile-schuster.de
 kfzonlineabmelden.de
 kfzteileverkaufen.com
+kg-finances.com
 kgfghij.com
 khandokerrestaurantonline.com
 khujo.shop
@@ -4808,6 +4808,7 @@ klassischesfahrradneu.com
 klauenpflegeschmid.de
 klaurboutik.shop
 klaus-meat-grill.ch
+kleidungangebote.com
 kleidungfrilufts.com
 klein-shop.de
 kleinanzeiqen-verkauf.de
@@ -5604,7 +5605,6 @@ meinfahrradstore.com
 meingartenwelt.com
 meinindustriebedarf24.com
 meinkofferde.com
-meinperfekterlebenslauf.de
 meinradladen.com
 meinrechneronline.de
 meintechnik.de
@@ -6138,6 +6138,7 @@ neweuropetoday.com
 newmodstrom.com
 newshopmarket.com
 newyorknewsnet.com
+nex-um.com
 nexaoutlethub24.shop
 nexavor.shop
 nexo-ki.com
@@ -6475,6 +6476,7 @@ orbitdealsflowtoday.online
 orca-slicerr.com
 orca.in.net
 orcaslicer.in.net
+orcaslicers.co
 orchidblazebeauty.com
 orchidnailpooler.com
 ordercarecenter.shop
@@ -6980,7 +6982,6 @@ purisakiofficial.com
 pursure.com
 pusheen.de-imex.de
 pvenergie24.de
-pw-express.com
 pyro-effects.com
 pyro-expression.com
 pzierxic.shop
@@ -7009,6 +7010,7 @@ quantwise.ai
 quantx-group.com
 quartier97.shop
 quatclub.com
+quatrepellets.com
 quayocchiali.it
 quaysideliverpool.com
 quaysouthafrica.net
@@ -7611,7 +7613,6 @@ senkkopfschraube.com
 sensecap.io
 senvix.de
 sepgoal.com
-sepkicks.com
 serenitybookshop.com
 seriesplus.org
 serndalle.com
@@ -8752,6 +8753,7 @@ true-bb.com
 true-ph.com
 true-pp.com
 true-weightlose.com
+truecrypt71a.com
 truenorthoptions.com
 trueph24.com
 truevaluepro.com
@@ -9468,6 +9470,7 @@ xn--pooldcher-z2a.de
 xn--rnoholzpelletsgmbh-d3b.de
 xn--vejazrich-u9a.com
 xnjxhhys.shop
+xnvest.com
 xo-trier.de
 xpertmarket.com
 xpmarkets.com
@@ -9517,6 +9520,7 @@ yournaturalathlettrading.shop
 yourshoppingkart.com
 yoursolarfuture.com
 youtradefx.com
+youyeshop.com
 youzuu.de
 ypeaiyad.shop
 ypohkgvp.shop
