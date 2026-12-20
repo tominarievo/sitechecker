@@ -1,7 +1,7 @@
 # 詐欺サイトチェッカー 同梱ブラックリスト
 # 出典: HaGeZi DNS Blocklists - Fake (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt)
 # ライセンス: GPL-3.0 (https://github.com/hagezi/dns-blocklists/blob/main/LICENSE)
-# 更新日: 2026-12-19  件数: 9630
+# 更新日: 2026-12-20  件数: 9649
 01crypto.com
 0dgwn.bemobtrcks.com
 0el-preiswert-kaufen.de
@@ -729,7 +729,10 @@ babywarepromo.com
 bachmann-handel.de
 bacigalupo-autoteile.de
 back-dani.shop
+backen-shop.com
 backenundsuben.com
+backformen-onsale.com
+backformen-shop.com
 badartikelsupply.com
 badeanzugtreff.de
 bademodeneu.com
@@ -744,6 +747,7 @@ bahnemanninvest.net
 bahnhof-apotheke-hersbruck.de
 bahntechnik-garten.de
 baillin-serge.com
+bake-store.com
 bakerrabatt.de
 bakta8.myshopify.com
 bakuronel-ai.net
@@ -830,6 +834,7 @@ bazaarskedeals.shop
 bbanc.com
 bbbtc.cloud
 bbgadget.de
+bbqaccessoriessale.com
 bbqingshop.com
 bccnerty.com
 bch-oberursel.de
@@ -1005,6 +1010,7 @@ bettbezugrabatt.com
 bettwarenundtextilien.com
 bewerberzentrale.com
 bewerte-den-shop.de
+beze.co
 beziehungspersoenlichkeit.de
 bfmmarkets.com
 bfmvip.com
@@ -1118,6 +1124,7 @@ bioamsee.de
 bioapoteka.store
 bioen-tech.de
 bioenergielogistik.de
+bioherby.de
 bioholzpellets.de
 biologischeshop.com
 biologischestation.de
@@ -1640,6 +1647,7 @@ cjforstservicekg.at
 cjuuri.shop
 ckbeautylife.de
 cklacrho.shop
+claimshub.xyz
 clair-montfils.com
 clarissaaquino.com
 clarks-germany.com
@@ -2057,6 +2065,7 @@ deko-traum.shop
 dekoartikelrabatt.de
 dekogoods.de
 dekorabatt.com
+dekoration-store.com
 dekorations-o-grod.de
 dekorationsmeister.com
 delecato.de
@@ -2911,6 +2920,7 @@ feuerholzkiste.de
 feuerholzliebe.de
 feuerundgrill.myshopify.com
 fewo-fiedler.de
+fewolio.de
 ffcchh.com
 ffinasshop.com
 fiammshop.eu
@@ -2967,6 +2977,7 @@ firmeneintrag.net
 first-matching.com
 firstgoldgmbh.com
 firstgoldshop.com
+fischenladen.com
 fischenmarken.com
 fischerfashion.com
 fit-perfect.de
@@ -3021,6 +3032,7 @@ fnlovesk.best
 focusetenergie.com
 foerdertechniks.com
 fokusfinanz.com
+foldingboxesstore.com
 fomozo.de
 fonckmichel-industrie.com
 fondesia.com
@@ -3104,6 +3116,7 @@ fridayrollcasino-online.de
 friedrich-betz.de
 friluftsbillig.com
 friluftsshopde.com
+friluftsverkauf.com
 friluftswear.com
 frisch-versand.de
 fritz-container-gmbh.de
@@ -3216,6 +3229,7 @@ garten-sommer.de
 garten-unser.de
 garten-werkzeugshop.com
 garten66.ch
+gartenaccessoiresshop.com
 gartenbarriere.com
 gartenbau-service.de
 gartenbaurheinruhr.de
@@ -3358,6 +3372,7 @@ german-audio-equipment.com
 german-pet-shop.com
 german-soundbox.com
 germandepartmentstore.com
+germaniatool.com
 germanlightartistry.com
 germanmanufaktur.de
 germanproduktshop.de
@@ -3724,6 +3739,7 @@ handlemylife.info
 handmadeshops.net
 handpanora.com
 handschellen.deveri.de
+handsoapstore.com
 handtholzhandelgmbh.de
 handwerker-katalog.net
 handwerker-wachstum.de
@@ -4276,7 +4292,6 @@ immediategranimator.com
 immediategranimator.io
 immediateproair.com
 immersiveaudiotheaters.com
-immobilien-verwaltung-walter.de
 immortaltop.de
 immotecta.de
 imo-energie.com
@@ -5024,6 +5039,7 @@ laserschiesskino.at
 lasertagarena-oftersheim.de
 lasportivaoutdoor.com
 lasportivaoutlet.de
+lasportivas.at
 lasportivaschuhe.at
 lasportivaworld.com
 lassola.it
@@ -6021,7 +6037,6 @@ myfaktory.com
 myfitnessdealz.de
 mygamesstore.com
 mygreensolaris.ch
-myhanna.de
 mykitworkshops.de
 mymedicalshop365.top
 mymedshoplive.com
@@ -6475,6 +6490,7 @@ orbisolyx.com
 orbitdealsflowtoday.online
 orca-slicerr.com
 orca.in.net
+orcaslicer.ai
 orcaslicer.in.net
 orcaslicers.co
 orchidblazebeauty.com
@@ -6815,6 +6831,7 @@ pokepoint.shop
 pokerstars-online.com
 pokestores.com
 polenboeller-deutschland.com
+polencapital-aml.mzgw.cc
 polenegermany.de
 poleneoutlet.de
 poleneparis.at
@@ -6831,7 +6848,6 @@ poolchlorrabatt.com
 poolcleaningfortmyersfl.com
 pooldayshop.shop
 pooldealsus.com
-poolgearclearance.com
 poolheaterpump.com
 poollogin.com
 poolsaunasupply.com
@@ -7782,6 +7798,7 @@ sixbaby.xyz
 sjpool.de
 skechersaustria.at
 skechersdeutschland.de
+skechersschuhe.at
 skecherstoresbest.de
 skelvurizont.at
 skgartenbau.de
@@ -7860,7 +7877,6 @@ softwarebilliger1.de
 sogoinvest.com
 sohigmbh.com
 sohlenlos.com
-soideverteilung.com
 sojakerzen.com
 solacebeauty.shop
 solagoshop.de
@@ -8188,6 +8204,7 @@ studioelani.com
 studioherr.com
 studiosflora.de
 studivia.de
+stuhleangebote.com
 stuhleshop.com
 stuhlgaeng.de
 stussy-berlin.de
@@ -8743,6 +8760,7 @@ triptistore.de
 triton-online.com
 tritoncapitalmarkets.com
 tritonmarkets.com
+trivio-handel.de
 trockenes-brennholz.com
 trockenesholz.de
 trockenholz.com
@@ -9291,6 +9309,7 @@ werkzeuge-maschinen.com
 werkzeugebillig.com
 werkzeugefurprofis.com
 werkzeugeholz.de
+werkzeugerasenmaher.de
 werkzeugheld24.de
 werkzeugkammer.com
 werkzeugland.com
