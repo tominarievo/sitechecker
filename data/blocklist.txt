@@ -1,12 +1,11 @@
 # 詐欺サイトチェッカー 同梱ブラックリスト
 # 出典: HaGeZi DNS Blocklists - Fake (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt)
 # ライセンス: GPL-3.0 (https://github.com/hagezi/dns-blocklists/blob/main/LICENSE)
-# 更新日: 2026-12-20  件数: 9649
+# 更新日: 2026-12-21  件数: 9660
 01crypto.com
 0dgwn.bemobtrcks.com
 0el-preiswert-kaufen.de
 0hyzxx-rc.myshopify.com
-1-rx-shop.com
 10xdealership.com
 123kamagra.cz
 123kamagra.net
@@ -280,7 +279,6 @@ allsaintsonlineuae.com
 allsaintsportugal.net
 allsaintsslovenija.com
 allskigear.com
-allstickers.org
 alltagsbeauty.de
 alltimeshop.de
 alltimesupermarket.com
@@ -848,6 +846,7 @@ bdxkepem.shop
 be-aetlcnshop.com
 beachitem.com
 beambright.de
+beamg.de
 beatusbikes.com
 beautifyshop.de
 beauty-erlebnisse.de
@@ -1560,7 +1559,6 @@ ccwjl.com
 cdlp.co.at
 cdzuzfnb.shop
 cedarfinance.com
-cefybzep.shop
 celerypets.com
 celio.com.de
 cellpeptides.com
@@ -1798,6 +1796,7 @@ craftrabatt.de
 crafts-sewing.com
 crankangebote.com
 craveless.at
+crazygames.shop
 crazyunbelieavablefunnel.com
 creamywear.com
 creatableshop.com
@@ -2340,6 +2339,7 @@ dwellivory.com
 dwellserene.com
 dwgbeautyshop.com
 dwnewstoday.com
+dws-international.com
 dwvqqwr.shop
 dynamicsauna.com
 dynamictrevion.com
@@ -3002,6 +3002,7 @@ fkkvvuuj.shop
 flair-hamburg.de
 flammenfreude.de
 fleischfresser-holzbau.de
+fleurops.com
 flexbikes.de
 flexihubstore.com
 flexioptions.com
@@ -3077,7 +3078,6 @@ fr.puprime.net
 fr.samtradefx.com
 fr.xpoken.com
 fragonard.co.at
-framezegame.com
 france-finances.com
 francemusicstore.com
 franke-kaufhaus.de
@@ -3089,7 +3089,6 @@ franzoesischebulldogge.at
 fredperryonlineshop.de
 freeavmhzwr.click
 freedomhats.shop
-freegurumk.best
 freemanagement.de
 freemobile24.de
 freeviagranow.com
@@ -3217,6 +3216,7 @@ gardenmow.com
 gardenpoint.info
 gardensvergen30.myshopify.com
 gardensvergen36.myshopify.com
+gardentoolssale.com
 gardeprowildkamera.de
 garten-forstgerate.de
 garten-gepflegt.de
@@ -3599,7 +3599,6 @@ grazapotheke.com
 green-shop.com.ua
 greenbird-shop.com
 greencrosspharmacy.online
-greendax.com
 greeneggstore.de
 greenhousesshop.com
 greentec-handel.de
@@ -3935,7 +3934,6 @@ heizungfachhandel.com
 heizungonlineshop.com
 heizungs-solar-webshop.de
 heizungselement.com
-heizungsinsel.de
 heizungsolar.com
 heizungstechnik-online.de
 heizungstechworld.com
@@ -4331,6 +4329,7 @@ influenzerstore.de
 info-euservice.com
 info-shop-online.com
 infodir.net
+infoscrypto.com
 infox24.de
 infraredsaunaspot.com
 ingbroker.com
@@ -4707,6 +4706,7 @@ kappafi.com
 kappasuomi.com
 karawane-handel24.de
 karedeutschland.com
+karger-agentur.de
 karhuskor.com
 karismalabel.de
 karlgarten.com
@@ -5009,6 +5009,7 @@ lampenbillig.com
 lampendream.com
 lampeplus.de
 lampeverkauf.com
+lampslightsshop.com
 lan-gensallz.com
 lan-gensalz.com
 lan-gensalz.de
@@ -5185,6 +5186,7 @@ liebem.de
 liebesaison.de
 liebesfreud.de
 liebly.de
+liewoodd.shop
 lifeaccessoriessupply.com
 lifebeautyme.com
 lifegaugebreeze.at
@@ -5242,7 +5244,6 @@ lkw-reifenpanne.com
 lkwpetru-shop.com
 ll-sheins.com
 ller.net
-lloyd.co.at
 lloydschuhesale.de
 lmfmotoculture.com
 loadbike.com
@@ -6027,7 +6028,6 @@ mybillpoint.com
 mycoczechia.com
 mycoinde.cc
 mycosmeticshop.de
-mycrypto24.com
 mydealz.live
 mydovinia.com
 mydreampetstore.com
@@ -6342,6 +6342,7 @@ off-campus.co
 offerpaint.com
 officeway.net
 officialdtspharmacy.shop
+officialfixdessertchocolatier.com
 officialrenewritualsupplement.shop
 offshorecheapmeds.com
 offsidegiugliano.shop
@@ -6924,7 +6925,6 @@ primepharm24.com
 primetechmarket.co
 primonial-group.com
 primuselektro.de
-prinsale.com
 printtestpageonline.com
 privaninvestment.com
 private-wine.com
@@ -7083,6 +7083,7 @@ radselect.de
 radsport-viernheim.de
 radteiledeal.com
 radteilewahl.com
+radtrikotoutlet.de
 radtrikottourdefrance.de
 radverkauf.com
 radzeit.com
@@ -7430,6 +7431,7 @@ sale-ersatzteile.com
 sale-live.com
 sale-meds.com
 sale-onlines.shop
+sale-perfume.com
 sale-scape.de
 saleelectrical.com
 saleemrizwan.com
@@ -7450,6 +7452,7 @@ salesportshoe.com
 salestore-vip.shop
 salestores.shop
 salewa-cz-2026.myshoplaza.com
+salewawanderschuhe.de
 saleworkshopequip.com
 salmingchile.com
 salmingslovenija.com
@@ -7629,6 +7632,7 @@ senkkopfschraube.com
 sensecap.io
 senvix.de
 sepgoal.com
+sepkicks.com
 serenitybookshop.com
 seriesplus.org
 serndalle.com
@@ -7820,6 +7824,7 @@ skvurthalen.at
 sky-trikot-shop.de
 skysupp.com
 skyvault.ltd
+sl-handel.de
 sl-leasinggesmbh.at
 slavianstore.com
 sleevefleh.com
@@ -8405,6 +8410,7 @@ tele-mag.de
 telecarsten-shop.de
 telekom-dresden.de
 telesys-market.com
+teller-store.com
 tellidex.io
 temp-dxvrqxhirzbigzysagqp.webadorsite.com
 tempusluxor.com.br
@@ -8486,6 +8492,7 @@ therapieschaukel.com
 thermentausch-gwhs.at
 thermohands.de
 thermomix.world
+thermoscup-shop.com
 thermotrix.de
 therushlightstore.com
 thesissystore.com
@@ -8538,6 +8545,7 @@ tinagarten.de
 tinarasen.com
 tippsfurkaufhauser.com
 tirzepatyd.eu
+tischlampenstore.com
 tischlerei-brouns.de
 tischlerei-eckart.de
 tischlereijache-shop.de
@@ -8627,6 +8635,7 @@ topfahrradzubehor.com
 topfastorder.com
 topgartenservice.de
 topgastronomie.com
+topglas.shop
 topheizlosungen.com
 tophoven-teilekfz.de
 topillstore.com
@@ -9051,6 +9060,7 @@ villagerrepair.com
 villawuffgmbh.com
 villena.shop
 villentoonlinecasino.org
+villeroy.shop
 vincispinonline.com
 vinero.at
 vingeneral.com
@@ -9280,7 +9290,6 @@ weleda.sa.com
 wellensteynjacke.de
 wellensteynshopde.com
 wellindal.de
-wellnessreviews.de
 wellnesssiteshop.com
 wellott.com
 welpenkaufen.at
@@ -9452,6 +9461,7 @@ x-clarity.com
 xanqcauc.shop
 xaslnsh.com
 xbjxnhtu.shop
+xcoinbroker.com
 xeniapublicity.com
 xenopharma-xp.com
 xeodis.com
@@ -9519,6 +9529,7 @@ yenbeauty.de
 yes-pharm.com
 yes-pills.com
 yeti-southafrica.co.za
+yeti.com.de
 yguxodod.shop
 yinga-vital.de
 yinzmkt-sales.com
