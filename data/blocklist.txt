@@ -1,7 +1,7 @@
 # 詐欺サイトチェッカー 同梱ブラックリスト
 # 出典: HaGeZi DNS Blocklists - Fake (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt)
 # ライセンス: GPL-3.0 (https://github.com/hagezi/dns-blocklists/blob/main/LICENSE)
-# 更新日: 2026-12-22  件数: 9685
+# 更新日: 2026-12-23  件数: 9690
 01crypto.com
 0dgwn.bemobtrcks.com
 0el-preiswert-kaufen.de
@@ -528,6 +528,7 @@ arp-consulting.net
 arredamenti-italia.de
 art-portrait.de
 artcrochetshop.com
+artek.com.de
 artelia-boutique.com
 artemondo.eu
 arteo-host.store
@@ -822,7 +823,6 @@ bauundwerkzeug.com
 bauwerkhaus.com
 bauzeug.de
 bavierth.shop
-bawz.store
 baxterstorey-catering.com
 baybaysshop.com
 bayer-heizen.at
@@ -1065,6 +1065,7 @@ bikeersatzteile.com
 bikefactoryplus.shop
 bikegadgetde.com
 bikegearsupply.com
+bikeheld24.de
 bikehelfer.com
 bikehelmlab.com
 bikelager-shop.de
@@ -1141,7 +1142,6 @@ bitcoin-xact.fr
 bitcoineer.ai
 bitcoinera.app
 bitcoinera.com
-bitebuns.com
 bitfinancial.info
 bitgetzx.com
 bitgrokapp.com
@@ -1223,6 +1223,7 @@ bomiafx.com
 bonficegermany.myshopify.com
 bongochat.de
 bongochat.me
+bonnavenegoce.com
 bonnieandbloom.com
 bonsaiexperte.com
 bonvya.com
@@ -1445,6 +1446,7 @@ cafe-hardenberg.de
 cafebar-die-apotheke.de
 cafiros.com
 cairnsport.de
+cake-wallet-web.at
 cali-ljekarna.com
 calidagermany.com
 calishop.de
@@ -1817,6 +1819,7 @@ crispischuhe.at
 crispischuhe.de
 cristalbarbershop.com
 crivasa.com
+crocsoutlet.co.at
 cronetrium-system-fr.com
 croozerangebote.com
 crowncottageshop.com
@@ -2144,6 +2147,7 @@ deutschlandticket.website
 deutschlandtv-4k.de
 deutwaren.de
 devalife.eu
+deweinwelthub.com
 dexer-handel.de
 dfbsports.com
 dfbworld.shop
@@ -2228,7 +2232,6 @@ dks-online.de
 dlholzhandel.de
 dmrbremsbelag.com
 dmsmax.com
-dnsloiwm.shop
 docgbeauty.de
 docjohnson-schritte.com
 doctorsolve.com
@@ -2403,6 +2406,7 @@ ebikesbxrasil.com
 ebikescooterfix.com
 ebiketeilekauf.com
 ebiketeileverkaufe.com
+ebikezubehoer.com
 ebm-heimwerk.com
 ebuyg.mom
 eccooutletdeutschland.de
@@ -2468,7 +2472,6 @@ eichhholtzsale.com
 ein-kaffee.de
 einfach-oel.com
 einfachknorke.de
-einfachlagerverwaltung.de
 einfachmobel.com
 einfahbacken.de
 einkaufsplattform-driver.de
@@ -2682,7 +2685,6 @@ eu.bagsvalley.cn
 eu.stanlyss1913.com
 eu.zooplusclub.com
 eufm.eu
-eumldnvk.shop
 eunits.de
 eurlexodus.com
 eurltddiffusion.com
@@ -3350,7 +3352,6 @@ genussbiss.com
 genussfein.com
 genussfrei.com
 genusskeller.com
-genusstropf.com
 geometrichome.com
 geoption.com
 georgie.at
@@ -3806,6 +3807,7 @@ haushaltsheld.com
 haushaltsreich.de
 haushaltswarendiscount.shop
 hausmarkt24.com
+hausmobel-de.com
 hausofvedashop.com
 hausonline24.com
 hauspellets.de
@@ -3823,7 +3825,6 @@ hawalili.de
 hbgartenservice.at
 hbginternational.com
 hcifund.com
-hdnmjlpy.shop
 headsupbaby.com
 healthful-pills.com
 healthlifereport.com
@@ -4117,6 +4118,7 @@ holzundheizungkontor.de
 holzundkunststueble.de
 holzundpellets.com
 holzundwerkzeug-bestequalitat.de
+holzverkauf-lfl.shop
 holzwaermedirekt.de
 holzwerke-unikat.de
 holzwerks.de
@@ -4645,6 +4647,7 @@ kamagra-webshop.com
 kamagra.at
 kamagra.guru
 kamagra.hr
+kamagra.io
 kamagra.love
 kamagra.net
 kamagra.sk
@@ -5090,6 +5093,7 @@ leboutique24.de
 lecker-box.de
 leckerdirekt.com
 leckerwurzede.com
+lecoinfraicheur.com
 lecreusets.de
 leder-hermann.com
 ledger.com.ag
@@ -5587,6 +5591,7 @@ medicareonthemoveaz.com
 medieu.com
 medievaldiffusion.com
 medikamente-rezeptfrei.com
+medimaxstore.de
 mediplus-berlin.de
 medirao.com
 medirezept.net
@@ -5662,6 +5667,7 @@ mendenshop.de
 mendira.de
 menido.de
 menily.com
+menilyshop.com
 mens-health-ph.com
 mentech.shop
 mepalconstructionmodulaire.com
@@ -5858,6 +5864,7 @@ modvigil.shop
 modvigil.sk
 moebel-haushalt.de
 moebel-onlineshop.com
+moebel-rieder-abverkauf.de
 moebelkick.de
 moebellagerhaus.com
 moebelmaerki-mtb.ch
@@ -6540,7 +6547,6 @@ oryokide.com
 oryokigeschirr.com
 oschuetz.de
 osgear.ws
-osiris.com.de
 osiriscards.store
 osirisfi.com
 osirisshoes.de
@@ -7298,7 +7304,6 @@ rieker-de.com
 riekeroutlet.de
 rigando.de
 rigebnqe.shop
-rigox.de
 rileyheftman.shop
 rimocontainersgmbh.de
 rimowaoutlet.at
@@ -7639,7 +7644,6 @@ selbsthilfegruppekonstant.de
 select-football.com
 selectedmedsonline.com
 sellano.de
-sellhqvs.best
 selorentiva.com
 selvorinai.net
 selwynmelis.com
@@ -7651,6 +7655,7 @@ senkkopfschraube.com
 sensecap.io
 senvix.de
 sepgoal.com
+sepkicks.com
 serenitybookshop.com
 seriesplus.org
 serndalle.com
