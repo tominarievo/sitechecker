@@ -1,7 +1,7 @@
 # 詐欺サイトチェッカー 同梱ブラックリスト
 # 出典: HaGeZi DNS Blocklists - Fake (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt)
 # ライセンス: GPL-3.0 (https://github.com/hagezi/dns-blocklists/blob/main/LICENSE)
-# 更新日: 2026-12-24  件数: 9672
+# 更新日: 2026-12-25  件数: 9665
 01crypto.com
 0dgwn.bemobtrcks.com
 0el-preiswert-kaufen.de
@@ -28,7 +28,6 @@
 21shoesshop.com
 24-fahrradladen.com
 24-modellstore.com
-24-pharm.com
 247blue.de
 24bauhandwerkerfabrik.com
 24med.net
@@ -551,7 +550,6 @@ ashibellebeauty.com
 ashvillecustomsaunas.com
 asiaingeschaft.com
 asiakuecheerlangen.de
-asics-sale.de
 asicsde.de
 asicsdeutschland.de
 asicskuwaitsale.com
@@ -620,6 +618,7 @@ auroradore.com
 aurorastocks.com
 aurorastore.pro
 aurudium.com
+aurum-foundation.com
 aurum.foundation
 aussiecarsupplies.com
 australiannewstoday.com
@@ -720,7 +719,6 @@ babygluckde.com
 babyglueck.shop
 babynippon.com
 babyschlafsack-abc.de
-babywarepromo.com
 bacharmohamed.com
 bachmann-handel.de
 bacigalupo-autoteile.de
@@ -1284,7 +1282,6 @@ brenn-holzinger.at
 brenner-berlin.com
 brennholz-anhaenger.de
 brennholz-brennstoff.com
-brennholz-emsland.de
 brennholz-forstservice-gilbert.de
 brennholz-friedrich.com
 brennholz-hans.de
@@ -1358,7 +1355,6 @@ brooksschuheberlin.de
 brooksshoesuk.com
 brotbackenshop.com
 browningforsale.com
-brunateschuhewerksverkauf.de
 brunnercampen.com
 brunoberg.com
 brunsohnbrennholz.de
@@ -1997,7 +1993,6 @@ dealwiththefeels.org
 deaspierhireworks.works
 deat1.matcha-sllim.cc
 debot-maschinen.de
-decantersale.com
 decohousely.com
 decokento.com
 deconestprolab.com
@@ -2619,7 +2614,6 @@ erektilnipilulky.net
 ergo-brennholz.de
 erinnersegel.com
 erix9.myshopify.com
-erjteroerp.xyz
 erleseneweine24.com
 ermatransport.com
 ernaehrungundenergie.de
@@ -2736,6 +2730,7 @@ evo-pharmacy.com
 evolgrafix.de
 evoqueebikeshop.shop
 evoragaming.com
+ewigerbund.org
 ewzmvasz.shop
 exakubusinessclub.com
 excelia.net
@@ -2852,7 +2847,6 @@ fargo-global.com
 farma-europe.com
 farmaed.com
 fashiongirl24.de
-fashionlink.store
 fashionwork.shop
 fasoo.de
 fassungakku.com
@@ -5253,7 +5247,6 @@ lkwpetru-shop.com
 ll-sheins.com
 ller.net
 lloydschuhesale.de
-lmfmotoculture.com
 loadbike.com
 lobrecht.net
 locajardin.com
@@ -5336,6 +5329,7 @@ luckybrand-deutschland.com
 lucyloopshop.com
 lukasplazapauls.shop
 lukeshoe.com
+luladiffusion.com
 lululemonrabatt.de
 lumerabeautyclub.com
 lumetrix-ai.com
@@ -5480,7 +5474,6 @@ markeat.net
 markenboss.de
 market.cedarbourne.com
 market.darrowmere.com
-market.fieldcrofton.com
 market.galeririva.com
 market.glenleigha.com
 market.livaxxen.org
@@ -5520,7 +5513,6 @@ mascpi.fr
 masculputernic.com
 masogrodo.com
 masonlinda.com
-massen.shop
 masterbaushop.de
 masters-dipl-kfm.de
 masti.store
@@ -6221,6 +6213,7 @@ nordroestkaffee.shop
 nordsee-agrar.com
 nordstolz.com
 nordza.de
+norevia-client.io
 norevia.io
 norma-media.com
 norqitor.com
@@ -7670,7 +7663,6 @@ shatech.de
 shebaike.com
 shellandsproutshop.com
 shevode.com
-shinehomedecor.com
 shinelampenshop.com
 shingirl.de
 shinyhair.de
@@ -8453,7 +8445,6 @@ tfbs-shop.com
 tfipost.com
 tga-degenfeld.at
 tgrdgljt.shop
-th0manns0und.shop
 thaibizdaily.com
 thailaendischekuecheberlin.de
 thailives.com
@@ -8810,6 +8801,7 @@ trustmeds24.com
 trustmedz.com
 trustonlinepharmacy.com
 trustpharm.to
+trustpharmsonline.com
 trustss.com
 trustydealmarket.com
 truuly.de
@@ -8954,6 +8946,7 @@ vandoxo.com
 vanea-barfussschuhe.com
 vanguarddetailco.com
 vanofashion.de
+vanss.de
 vantagetrades.com
 vapegunstig.de
 vapekitprime.com
