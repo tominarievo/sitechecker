@@ -1,7 +1,7 @@
 # 詐欺サイトチェッカー 同梱ブラックリスト
 # 出典: HaGeZi DNS Blocklists - Fake (https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt)
 # ライセンス: GPL-3.0 (https://github.com/hagezi/dns-blocklists/blob/main/LICENSE)
-# 更新日: 2026-12-30  件数: 9687
+# 更新日: 2027-01-01  件数: 9679
 01crypto.com
 0dgwn.bemobtrcks.com
 0el-preiswert-kaufen.de
@@ -548,6 +548,7 @@ asela-handel.de
 asfig-strasse.com
 asfinaq.de
 asfinet.info
+ashbergh.com
 ashibellebeauty.com
 ashvillecustomsaunas.com
 asiaingeschaft.com
@@ -1080,7 +1081,6 @@ biladishop.com
 billardpros.com
 billardsportshop.com
 billig-werkzeug.com
-billigcampings.com
 billigdesignerkleidung.de
 billigelektrofahrrad.com
 billiger-heizen.com
@@ -1290,7 +1290,6 @@ brennholz-market.com
 brennholz-pellets.com
 brennholz-quelle.de
 brennholz-wieslohn.de
-brennholz-world.at
 brennholzanhanger.de
 brennholzauswahl.de
 brennholzbestpreis.com
@@ -1306,6 +1305,7 @@ brennholzhaus.de
 brennholzhochwald-de.com
 brennholzhof-marktzeuln.de
 brennholzkamin.de
+brennholzlager.com
 brennholzmeister.de
 brennholzmuscheid.com
 brennholzrupp.de
@@ -1377,6 +1377,7 @@ bueromoebels.de
 buerozauber.de
 buestyle.com
 buffaloskorsverige.com
+buildmaterialstore.com
 buislearny.com
 bullbittrade.com
 bullplay.de
@@ -1572,6 +1573,7 @@ cgctv.com
 cgystuby.shop
 chacos.at
 chaitox.com
+chaletwelt.com
 champion-bulldoggen.com
 champion-polska.pl
 champion.co.at
@@ -1661,7 +1663,6 @@ clicfenetres-sarl.de
 click-earn.to
 click-zigaretten.com
 clickeentregas.com.br
-clickgadgets.club
 clickworker.de
 client.vertorise.com
 clifbarosterreich.at
@@ -2646,6 +2647,7 @@ essanzashop.com
 essaro.de
 essayplanet.org
 essor-invexaro.fr
+essorinvexaro.fr
 estatesalescharlestonwestvirginia.com
 estilobrasilofertas.com
 estiloserena.com.br
@@ -2927,6 +2929,7 @@ filmkorn.shop
 filmsuitve.com
 filzkunstwerkstatt.de
 fin-tradix.com
+finalatransports.com
 finalize-onlineagora.org
 finalonline.store
 finance-futur.com
@@ -3178,7 +3181,6 @@ games-modellbau-shop.com
 gamesmania.shop
 gamespoolsgel.com
 gamestopde.com
-gamestopland.com
 gameverkauf.de
 gamifo.com
 gaming-experte-de.com
@@ -3274,6 +3276,7 @@ gartenrasenmaher.com
 gartenratgeberplus.de
 gartensbillig.com
 gartenschoner.com
+gartenschritte.de
 gartenschwester.de
 gartensim.de
 gartenstores.com
@@ -3546,6 +3549,7 @@ good-outdoor-shop.com
 good-pills.com
 good-whiskey.com
 goodensolarenergylimited.com
+goodersatzteileshop.com
 goodguanvs.click
 goodideatrade.com
 goodotisnop.click
@@ -3765,6 +3769,7 @@ happyhun.de
 happykidtoys.ru
 harderex.com
 hardwaretoolzone.de
+hardwarewelt.com
 hardwarewerkzeugshop.com
 harithasolar.com
 harleydavidsons.at
@@ -4219,7 +4224,6 @@ hyip.com
 hypedrip.top
 hyper-pools.com
 hyperx-pool.com
-hypma.com
 hypo-4u.de
 i-velus.com
 ia-patrimoine.com
@@ -4443,7 +4447,6 @@ jackjonesbootmaker.com
 jackwolfskinoutletdeutschland.de
 jagdschwestern.de
 jagute.de
-jairpecas.com
 janinahfashionstore.com
 janner.shop
 jans.gmbh
@@ -4516,7 +4519,6 @@ jokerycasino-online.de
 joketland.com
 jokettlannd.com
 joko-musik.com
-jolamsneaker.com
 jolyeshop.com
 jon-balkanshop.de
 jonasblsake.com
@@ -4626,7 +4628,6 @@ kamagra-pro.online
 kamagra-shop-cesko.com
 kamagra-shop.eu
 kamagra-shop.sk
-kamagra-sk.eu
 kamagra-slovakia.sk
 kamagra-viagra-cialis.sk
 kamagra-webshop.com
@@ -4702,6 +4703,7 @@ kanuonlineshop.com
 kanyecharms.store
 kanzlei-neudeck.de
 kapitaalkern.com
+kapital-direkt.de
 kapitalcheck.de
 kappafi.com
 kappasuomi.com
@@ -4785,7 +4787,6 @@ kidebro.com
 kidgames.life
 kids-craft.de
 kiezstoff.shop
-kilowen.com
 kinderbetreuungsgeldportal.at
 kindergarten-supplies.com
 kindergarten-waldenrath.de
@@ -4900,6 +4901,7 @@ kora-store.de
 korata.com
 korbheld.de
 korfys.shop
+korumde.com
 korvenox.com
 koupit-pilulky.com
 koupit-pilulky.cz
@@ -5285,7 +5287,6 @@ longchamposterrelch.com
 longchampsale.de
 longrunfood.com
 loomzo.com
-loop-earplugsschweiz.com
 loporty.shop
 loraartweare.shop
 lorenz-kurreisen.de
@@ -5481,7 +5482,6 @@ markeat.net
 markenboss.de
 market.cedarbourne.com
 market.darrowmere.com
-market.fieldcrofton.com
 market.galeririva.com
 market.glenleigha.com
 market.livaxxen.org
@@ -5509,6 +5509,7 @@ marktplatzzoner.de
 marktpro.de
 marktsmart.de
 markvexo-ai.com
+markvexoki.at
 marmot-deutschland.de
 martin-luther-kindergarten-arnsberg.de
 marvelcasino-online.de
@@ -5773,6 +5774,7 @@ miyasale.com
 mizuno-hungary.com
 mizunode.com
 mizunonorway.com
+mizunos.de
 mkc-invest.com
 mkdfx.fr
 mkentertainment.nl
@@ -5981,7 +5983,6 @@ mtbandroad.com
 mtbcapitals.com
 mto-service.com
 muckbootdanmark.com
-muckbootsosterreich.at
 muckbootsoutletstore.de
 muckbootssverige.com
 mudanzasideal.com
@@ -6244,6 +6245,7 @@ nova-finance.net
 novafin.org
 novafinanz.de
 novambients.de
+novando.de
 novaoutletshopcheckout.site
 novaoutletshopcheckoutpay.site
 novaoutletshopcheckoutpay.store
@@ -6457,7 +6459,6 @@ onlineshop77.de
 onlineshopman.de
 onlinesupport24.top
 onlineteddy.com
-onlinetoolsale.com
 onlinetopgarden.com
 onlinevrach-24.online
 onlinomarkt.de
@@ -6666,7 +6667,6 @@ pdkosmetik.de
 peakdesigns.de
 peakexperiences.ritll.com
 peawholesaler.com
-pecasusadasantista.com
 pedalfreunde.de
 pedalpalast.de
 peekcloppenburg-berlin.de
@@ -6770,6 +6770,7 @@ pharmaserve.com
 pharmatheke-europe.com
 pharmrx-1.com
 pharmuno.com
+philippsthomas.com
 phoenix-elektro.com
 phone-pool.de
 photoschneider.de
@@ -6884,6 +6885,7 @@ portugalnewstoday.com
 poseidon-home.com
 poseidonbikeworld.shop
 post-nachsenden.de
+postcard.news
 postgazettenewstoday.com
 potencia-shop.com
 potencianovelowebaruhaz.com
@@ -6916,7 +6918,6 @@ premium-heizholz.com
 premiumbrennholz.com
 premiumedelnicetrachtenmo.shop
 premiumfeuer.com
-premiumholzhandel.pl
 presentpanda.de
 preshop-online.com
 presseausweis-beantragen.at
@@ -7324,7 +7325,6 @@ robinhood-563824.com
 robinienmoebel.de
 robo-center.com
 robo-center.de
-roborockosterreich.at
 roborocks.de
 robot-tonde-aspir.com
 robotikstore.com
@@ -7499,7 +7499,6 @@ sanitaer-meier.de
 sanitaerfreude.com
 sanitaetshausshop.com
 sante360plus.com
-santorinicasa.com
 sanuk-philippines.com
 sanukdublin.com
 sanuknz.com
@@ -7648,7 +7647,6 @@ senade.de
 sendrasuomi.net
 senhheiser.icu
 senkkopfschraube.com
-sensecap.io
 senvix.de
 seoeeo.com
 sepgoal.com
@@ -7840,7 +7838,6 @@ skvurthalen.at
 sky-trikot-shop.de
 skysupp.com
 skyvault.ltd
-sl-handel.de
 sl-leasinggesmbh.at
 slavianstore.com
 sleevefleh.com
@@ -7900,7 +7897,6 @@ sogoinvest.com
 sohigmbh.com
 sohlenlos.com
 sojakerzen.com
-solacebeauty.shop
 solagoshop.de
 solamira.de
 solancie.com
@@ -7951,7 +7947,6 @@ solidewaren.com
 solixal.com
 sollivanshop.com
 solofa.de
-solovair.at
 solovairbelgium.net
 solovairbrasil.com
 solovaircanada.net
@@ -7990,7 +7985,6 @@ sotruck-partners.com
 souhutiyu-online.com
 soundcore.co.at
 soundtechnik-schmidt.de
-sousaltd.de
 southvalley.com.br
 souzaeoliveira.com.br
 sovennas-en.com
@@ -8187,7 +8181,6 @@ storch-apotheke.com
 store-awnings.com
 store-nyx.com
 store-specialty.com
-store.calverivani.com
 store.elmleigha.com
 store.maveliselo.com
 store.promomesh.com
@@ -8301,7 +8294,6 @@ supraschuheonlineshop.de
 suprashoescanada.com
 surflyn.myshopify.com
 suscap-ag.de
-suveneoutlet.com
 suxxessfx.com
 svitla-vip.co
 svojaljekarna.hr
@@ -8470,6 +8462,7 @@ tfbs-shop.com
 tfipost.com
 tga-degenfeld.at
 tgrdgljt.shop
+th0manns0und.shop
 thaibizdaily.com
 thailaendischekuecheberlin.de
 thailives.com
@@ -8626,7 +8619,6 @@ tondeusediscount.com
 tondratex.com
 tonedo.de
 toni-greif.de
-toniesrabattde.com
 toniesspielzeug.com
 tonmann.net
 toolclearancesale.com
@@ -8820,6 +8812,7 @@ trustmeds24.com
 trustmedz.com
 trustonlinepharmacy.com
 trustpharm.to
+trustpharmsonline.com
 trustss.com
 trustydealmarket.com
 truuly.de
@@ -9226,7 +9219,6 @@ warenhauswelt.com
 warenmarkt24.com
 warenweltpro.com
 waris-solar.de
-warmeholz.com
 warmeholze.de
 warmeholzhaus.com
 warmeluxe.com
@@ -9467,7 +9459,6 @@ workerflix.com
 workhomeoffice.de
 workingpool-el.com
 workshopdiac.com
-workshopgearonline.com
 workshophafen.de
 world-coin.eu
 worldchinesemedia.com
@@ -9681,6 +9672,7 @@ zulveninvestatm.com
 zumaro.de
 zumil.de
 zusammenmitthule.de
+zusellmk.click
 zweirad-handel.com
 zwergspitzpomeranian.com
 zycrian.com
